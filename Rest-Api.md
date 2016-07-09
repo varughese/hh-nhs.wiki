@@ -5,7 +5,8 @@ All users can make the following requests. Each request will be a different func
 #### `POST` 
 Send username and password, get back token. **This token is required for all requests**
 
----
+
+## Users
 
 ## `api/users/`
 #### `POST` 
@@ -27,6 +28,7 @@ Example return
 }
 ```
 
+## Events
 
 ## `api/users/:userID/events`
 #### `GET` 
