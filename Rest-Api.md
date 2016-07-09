@@ -54,7 +54,13 @@ Create a new upcoming event that will display when other's do a `GET`.
 #### `PUT`
 Incase Fromal needs to fix something about an event.
 
-## `api/users/:userID/events/:eventID`
-#### `PUT`
-Lauren will be the only person allowed to `PUT` to other users events to mark them as "checked".
-
+## `api/users/:userID/events/:eventID/check`
+#### `POST`
+Lauren will be the only person allowed to `POST` other users events to mark them as "checked". You must post
+```js
+{
+  checked: true
+}
+```
+#### `GET`
+This just returns if that event is checked or not.
