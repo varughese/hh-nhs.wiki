@@ -56,7 +56,7 @@ Incase Fromal needs to fix something about an event.
 
 ## `api/users/:userID/events/:eventID/check`
 #### `POST`
-Lauren will be the only person allowed to `POST` other users events to mark them as "checked". You must post
+Lauren will be the only person allowed to `POST` other users events to mark them as "checked". You must post an object with checked to check or uncheck the event.
 ```js
 {
   checked: true
