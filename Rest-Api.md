@@ -51,6 +51,8 @@ These are only accessible by Lauren and Fromal. Admins will have a `admin: true`
 ## `api/upcoming-events`
 #### `POST`
 Create a new upcoming event that will display when other's do a `GET`.
+#### `PUT`
+Incase Fromal needs to fix something about an event.
 
 ## `api/users/:userID/events/:eventID`
 #### `PUT`
