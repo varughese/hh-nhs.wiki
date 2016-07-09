@@ -43,7 +43,10 @@ Create a new event
 
 ## `api/upcoming-events`
 #### `GET` 
-Gives back a list of all events specifically entered by Fromal. This will be used for an upcoming events section and used for auto completion when creating a new event.
+Gives back a list of all events specifically entered by Fromal. This will be used for an upcoming events section.
+#### *query* `name`
+By passing in a name query parameter, it will return only those that contain the passed in name (case insensitive). This is what will be used for the auto complete when creating a new event. 
+
 
 # Admin  
 These are only accessible by Lauren and Fromal. Admins will have a `admin: true` flag when their User is created. Middleware will be used on the following routes that check if the token is a token of an admin.
